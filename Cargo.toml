@@ -1,16 +1,36 @@
 [package]
 name = "indexter"
-version = "0.1.0"
+version = "0.1.0-pre-alpha.1"
 edition = "2024"
+authors = ["ProgramerXYZ"]
+repository = "https://github.com/ProgramerXYZ/Indexter"
+description = "A modern filesystem toolkit written in Rust."
+
+[package.metadata.wix]
+upgrade-guid = "A1E59E13-D47F-43F1-B1ED-6D9C5C6E18A6"
+path-guid = "F49B968E-E5C2-4086-A0B3-D2956F2B312C"
+license = false
+eula = false
 
 [dependencies]
 indicatif = "0.17"
 rusqlite = { version = "0.40.2", features = ["bundled"] }
 
 [profile.dev]
-opt-level=0
+opt-level=0 
+debug=true
+
+[profile.dev.package."*"]
+opt-level = 3
 
 [profile.release]
 opt-level=3
 debug=false
 overflow-checks= true
+odegen-units=1
+lto="fat"
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"

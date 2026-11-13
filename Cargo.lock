@@ -126,7 +126,7 @@ dependencies = [
 
 [[package]]
 name = "indexter"
-version = "0.1.0"
+version = "0.1.0-pre-alpha.1"
 dependencies = [
  "indicatif",
  "rusqlite",
