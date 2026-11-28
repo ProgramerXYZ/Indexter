@@ -2,6 +2,8 @@
 mod cli;
 mod commands;
 mod database;
+mod models;
+mod utils;
 
 use std::{
     env,

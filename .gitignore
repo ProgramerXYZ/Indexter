@@ -2,3 +2,6 @@
 /.indexter 
 indexter.db
 
+.indexter/
+.indexter/indexter-logs.db
+Cargo.lock

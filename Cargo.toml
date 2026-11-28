@@ -13,6 +13,7 @@ license = false
 eula = false
 
 [dependencies]
+console = "0.16.6"
 indicatif = "0.17"
 rusqlite = { version = "0.40.2", features = ["bundled"] }
 
